@@ -1,0 +1,5 @@
+I learned how to use GitHub to manage requirements for a project. I used GitHub Wiki to document the requirements in one place. I found it useful to break down the requirements into GitHub Issues and label them as functional, non-functional, high priority, medium priority, or low priority. This helped me organize and track the project tasks.
+
+I also tried organizing these issues using the GitHub Projects Kanban board. I added columns like "To Do," "In Progress," and "Done" to visualize the workflow. I moved some issues to "In Progress" to simulate actual development.
+
+However, I faced some challenges. I found it a bit tricky to navigate between different GitHub features like repositories, wikis, issues, and projects. Setting up everything took some time, and I had to refer back to the instructions a few times. Also, deciding how to categorize and prioritize the requirements wasn't always straightforward. I realized that while GitHub is good for collaboration, it might not be as specialized as dedicated requirements management tools. Overall, this exercise gave me practical experience in using GitHub beyond just code version control.
